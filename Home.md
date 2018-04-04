@@ -56,7 +56,7 @@
 $ npm run dev
 ```
 
-开发完成后 `$ npm run build` 一下然后再 Chrome 中加载未打包插件，执行打包后放入 `release` 文件夹
+开发完成后 `$ npm run build` 一下然后在 Chrome 中加载未打包插件，执行打包后放入 `release` 文件夹
 
 ## 可能还要做的
 
