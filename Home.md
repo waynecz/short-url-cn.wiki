@@ -9,13 +9,15 @@
 ![Chrome 60+](https://img.shields.io/badge/chrome-60%2B-blue.svg?style=for-the-badge)
 ![Webpack 4.0+](https://img.shields.io/badge/webpack-4-brightgreen.svg?style=for-the-badge)
 
-漂亮的划词翻译插件 / 让你在 Chrome 上背单词
+🤩 漂亮的划词翻译插件 / 让你在 Chrome 上背单词
+
+<br>
 
 ## 特性
 
-* 基本的「中译英」、「英译中」和各种语言的译英
-* 基于牛津字典的「英英翻译」、「例句」
-* 单词可收藏至「生词簿」，可同步至其他桌面 Chomre 设备
+* 「中译英」、「英译中」和各种语言的译英
+* 牛津「英英翻译」、「例句」
+* 「生词簿」，可同步至其他桌面 Chomre 设备
 * 基于记忆曲线的「吐司弹词」
 * 外链「词根词缀」
 * 颜值？
